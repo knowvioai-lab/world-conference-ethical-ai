@@ -460,3 +460,10 @@ a { color: var(--blue-2); }
 html, body { overflow-x: clip; max-width: 100%; }
 main { overflow-x: clip; }
 [hidden] { display: none !important; }
+/* brand logo images */
+.brand img { height: 26px; width: auto; display: block; }
+.brand .logo-light { display: none; }
+.nav.menu-open .brand .logo-dark { display: none; }
+.nav.menu-open .brand .logo-light { display: block; }
+.footer .brand img { height: 30px; }
+@media (max-width: 600px) { .brand img { height: 22px; } }

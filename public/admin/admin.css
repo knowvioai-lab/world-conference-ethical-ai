@@ -146,3 +146,6 @@ textarea { min-height: 110px; resize: vertical; }
   .ph-actions { width: 100%; }
   .row { grid-template-columns: 1fr; gap: 6px; }
 }
+.side .logo { display: grid; gap: 6px; font-size: 1.2rem; }
+.side-logo { height: 24px; width: auto; }
+@media (max-width: 900px) { .side .logo span { display: none; } .side-logo { height: 18px; } }
