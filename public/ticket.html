@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Ticket · World Conference on Ethical AI</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/ticket.css" />
+</head>
+<body class="ticket-page">
+  <header class="nav scrolled">
+    <a href="/" class="brand"><svg class="brand-mark" viewBox="0 0 64 32" aria-hidden="true"><path d="M2 20 C14 6, 22 6, 30 16 S 46 28, 62 10" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M18 28 L34 4" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg><span>KNOWVIO AI</span></a>
+    <a href="/" class="btn btn-ghost">← Event page</a>
+  </header>
+  <main class="tp-wrap">
+    <div id="tpLoading" class="tp-loading"><span class="spinner"></span> Loading your ticket…</div>
+    <div id="tpError" class="empty-note" hidden><b>Ticket not found</b>Check the link, or <a href="/#register">find your ticket</a> using your email.</div>
+    <section id="tp" hidden>
+      <p class="kicker">Your ticket</p>
+      <h1 class="h2">See you on <span class="hl">19 December</span>, <span id="tpFirst"></span>!</h1>
+      <div class="ticket">
+        <div class="ticket-main">
+          <p class="ticket-kicker">ADMIT ONE · VIRTUAL</p>
+          <h3>World Conference<br>on <em>Ethical AI</em></h3>
+          <p class="ticket-name" id="tpName"></p>
+          <p class="ticket-meta" id="tpMeta"></p>
+          <div class="ticket-when"><span>SAT 19 DEC 2026</span><span>6:00 PM WAT</span></div>
+        </div>
+        <div class="ticket-stub"><small>TICKET</small><b id="tpCode"></b><small>ATTENDEE</small><b id="tpNum"></b></div>
+        <div class="ticket-shine" aria-hidden="true"></div>
+      </div>
+      <p class="local-time" id="tpLocal"></p>
+      <div class="countdown" id="tpCountdown"><div><b data-cd="d">00</b><span>Days</span></div><div><b data-cd="h">00</b><span>Hours</span></div><div><b data-cd="m">00</b><span>Minutes</span></div><div><b data-cd="s">00</b><span>Seconds</span></div></div>
+      <div class="join-box">
+        <h2>Join the conference</h2>
+        <div class="join-links" id="joinLinks"></div>
+      </div>
+      <div class="success-actions">
+        <a class="btn btn-ghost" id="tpGcal" target="_blank" rel="noopener">Add to Google Calendar</a>
+        <button class="btn btn-ghost" id="tpIcs" type="button">Download .ics</button>
+        <button class="btn btn-ghost" id="tpPrint" type="button">Print / save ticket</button>
+      </div>
+    </section>
+  </main>
+  <script src="/js/ticket.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin · World Conference on Ethical AI</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+  <!-- LOGIN -->
+  <div class="login" id="login" hidden>
+    <form class="login-card" id="loginForm">
+      <div class="logo">WCEAI <span>Admin</span></div>
+      <p>Sign in to manage the World Conference on Ethical AI.</p>
+      <label>Email<input name="email" type="email" autocomplete="username" required /></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required /></label>
+      <p class="err" id="loginErr"></p>
+      <button class="btn primary block" type="submit">Sign in</button>
+      <a href="/" class="muted-link">← Back to event page</a>
+    </form>
+  </div>
+
+  <!-- APP -->
+  <div class="app" id="app" hidden>
+    <aside class="side">
+      <div class="logo">WCEAI <span>Admin</span></div>
+      <nav class="tabs" id="tabs">
+        <button data-tab="overview" class="active"><i>▦</i><span>Overview</span></button>
+        <button data-tab="registrations"><i>☰</i><span>Registrations</span></button>
+        <button data-tab="speakers"><i>◉</i><span>Speakers</span></button>
+        <button data-tab="agenda"><i>◷</i><span>Agenda</span></button>
+        <button data-tab="partners"><i>◆</i><span>Partners</span></button>
+        <button data-tab="settings"><i>⚙</i><span>Settings</span></button>
+      </nav>
+      <div class="side-foot">
+        <a href="/" target="_blank" class="btn ghost block">View site ↗</a>
+        <button class="btn ghost block" id="logout">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <!-- OVERVIEW -->
+      <section class="panel" data-panel="overview">
+        <header class="ph"><div><h1>Overview</h1><p class="muted" id="whoami"></p></div><a class="btn primary" href="/api/admin/registrations.csv">Export CSV</a></header>
+        <div class="kpis" id="kpis"></div>
+        <div class="grid2">
+          <div class="card"><h3>Registrations, last 30 days</h3><div id="dailyChart" class="chart"></div></div>
+          <div class="card"><h3>Top countries</h3><div id="countryBars"></div></div>
+          <div class="card"><h3>Attending as</h3><div id="typeBars"></div></div>
+          <div class="card"><h3>How they heard about us</h3><div id="sourceBars"></div></div>
+        </div>
+      </section>
+
+      <!-- REGISTRATIONS -->
+      <section class="panel" data-panel="registrations" hidden>
+        <header class="ph"><div><h1>Registrations</h1><p class="muted" id="regCount"></p></div>
+          <div class="ph-actions"><input type="search" id="regSearch" placeholder="Search name, email, country, ticket…" /><a class="btn primary" href="/api/admin/registrations.csv">Export CSV</a><a class="btn ghost" href="/api/admin/subscribers.csv">Subscribers CSV</a></div>
+        </header>
+        <div class="card table-card">
+          <table class="table"><thead><tr><th>Ticket</th><th>Name</th><th>Email</th><th>Country</th><th>Organization</th><th>Type</th><th>Registered</th><th></th></tr></thead><tbody id="regBody"></tbody></table>
+        </div>
+        <div class="pager" id="regPager"></div>
+      </section>
+
+      <!-- SPEAKERS -->
+      <section class="panel" data-panel="speakers" hidden>
+        <header class="ph"><div><h1>Speakers</h1><p class="muted">Published speakers appear on the landing page instantly.</p></div><button class="btn primary" data-new="speakers">+ Add speaker</button></header>
+        <div class="cards" id="list-speakers"></div>
+      </section>
+
+      <!-- AGENDA -->
+      <section class="panel" data-panel="agenda" hidden>
+        <header class="ph"><div><h1>Agenda</h1><p class="muted">Sessions are shown in order of “Sort order”, then start time.</p></div><button class="btn primary" data-new="agenda">+ Add session</button></header>
+        <div class="rows" id="list-agenda"></div>
+      </section>
+
+      <!-- PARTNERS -->
+      <section class="panel" data-panel="partners" hidden>
+        <header class="ph"><div><h1>Partners &amp; exhibitors</h1><p class="muted">Grouped by tier on the landing page.</p></div><button class="btn primary" data-new="partners">+ Add partner</button></header>
+        <div class="cards" id="list-partners"></div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="panel" data-panel="settings" hidden>
+        <header class="ph"><div><h1>Event settings</h1><p class="muted">Changes go live on the landing page immediately.</p></div></header>
+        <form class="card settings" id="settingsForm"></form>
+      </section>
+    </main>
+  </div>
+
+  <!-- Editor drawer -->
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer-bg" data-close></div>
+    <form class="drawer-card" id="editForm">
+      <header><h2 id="editTitle"></h2><button type="button" class="x" data-close>×</button></header>
+      <div class="drawer-body" id="editBody"></div>
+      <footer><p class="err" id="editErr"></p><button type="button" class="btn ghost" data-close>Cancel</button><button class="btn primary" type="submit">Save</button></footer>
+    </form>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

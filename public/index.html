@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>World Conference on Ethical AI 2026 · Knowvio AI</title>
+  <meta name="description" content="World Conference on Ethical AI — Building A Resourceful AI Future For Humanity. Saturday 19 December 2026, 6:00 PM WAT. Free, live on Zoom & YouTube." />
+  <meta property="og:title" content="World Conference on Ethical AI 2026" />
+  <meta property="og:description" content="Building A Resourceful AI Future For Humanity · Sat 19 Dec 2026 · 6:00 PM WAT · Free on Zoom & YouTube" />
+  <meta property="og:image" content="/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0b1f8f" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand" aria-label="Knowvio AI home">
+      <svg class="brand-mark" viewBox="0 0 64 32" aria-hidden="true"><path d="M2 20 C14 6, 22 6, 30 16 S 46 28, 62 10" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M18 28 L34 4" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+      <span>KNOWVIO AI</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#join">How to join</a>
+      <a href="#partners">Partners</a>
+      <a href="#faq">FAQ</a>
+      <a href="#register" class="btn btn-yellow nav-cta">Register free</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="globe" class="globe" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="megaphone left" aria-hidden="true"></div>
+      <div class="megaphone right" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="eyebrow reveal-hero" style="--d:0"><span class="live-dot"></span> Virtual · Global · Free to attend</p>
+        <h1 class="title-stack" aria-label="World Conference on Ethical AI">
+          <span class="tblock t1" style="--d:1"><span>WORLD</span></span>
+          <span class="tblock t2" style="--d:2"><span>CONFERENCE</span></span>
+          <span class="tblock t3" style="--d:3"><span>ON <em>ETHICAL AI</em></span></span>
+        </h1>
+
+        <div class="theme-box frame reveal-hero" style="--d:4">
+          <i></i><i></i><i></i><i></i>
+          <div class="theme-label"><span>THEME</span></div>
+          <p class="theme-text" data-bind="theme">Building A Resourceful AI Future For Humanity</p>
+        </div>
+
+        <div class="when reveal-hero" style="--d:5">
+          <div class="when-time"><small>TIME:</small><strong>06:00 PM</strong><span>PROMPT</span></div>
+          <div class="when-date"><small><span>DATE</span></small><strong>SATURDAY 19TH DECEMBER, 2026</strong></div>
+        </div>
+        <p class="local-time reveal-hero" style="--d:5" id="localTime"></p>
+
+        <div class="countdown reveal-hero" style="--d:6" id="countdown" aria-live="polite">
+          <div><b data-cd="d">00</b><span>Days</span></div>
+          <div><b data-cd="h">00</b><span>Hours</span></div>
+          <div><b data-cd="m">00</b><span>Minutes</span></div>
+          <div><b data-cd="s">00</b><span>Seconds</span></div>
+        </div>
+
+        <div class="hero-actions reveal-hero" style="--d:7">
+          <a href="#register" class="btn btn-primary btn-lg magnetic">Reserve my free seat <span class="arrow">→</span></a>
+          <div class="live-on">
+            <small>Live on:</small>
+            <span class="platform"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="6" width="15" height="12" rx="3" fill="#2d8cff"/><path d="M16 10.5 23 7v10l-7-3.5z" fill="#2d8cff"/></svg>Zoom</span>
+            <span class="platform"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="5" width="22" height="14" rx="4" fill="#ff0000"/><path d="M10 9v6l5-3z" fill="#fff"/></svg>YouTube</span>
+          </div>
+          <div class="ticket-free" aria-label="Ticket fee: free"><small>TICKET<br>FEE</small><b>FREE</b></div>
+        </div>
+        <p class="reg-pill reveal-hero" style="--d:8" id="regPill" hidden><span class="pulse"></span><b data-bind="registrations">0</b> people already registered</p>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Responsible AI</span><span>✦</span><span>AI Safety</span><span>✦</span><span>Governance &amp; Policy</span><span>✦</span><span>Fairness &amp; Inclusion</span><span>✦</span><span>Data Privacy</span><span>✦</span><span>AI for Africa</span><span>✦</span><span>Sustainable AI</span><span>✦</span><span>Human-Centred Design</span><span>✦</span><span>Transparency</span><span>✦</span>
+        <span>Responsible AI</span><span>✦</span><span>AI Safety</span><span>✦</span><span>Governance &amp; Policy</span><span>✦</span><span>Fairness &amp; Inclusion</span><span>✦</span><span>Data Privacy</span><span>✦</span><span>AI for Africa</span><span>✦</span><span>Sustainable AI</span><span>✦</span><span>Human-Centred Design</span><span>✦</span><span>Transparency</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ROLLOUT / STATS -->
+    <section class="section rollout" id="rollout">
+      <div class="container">
+        <h2 class="rollout-title frame reveal"><i></i><i></i><i></i><i></i>EVENT ROLLOUT</h2>
+        <div class="stats">
+          <div class="stat reveal" style="--d:0"><b data-count="stat_days">1</b><span>Conference<br>Day</span></div>
+          <div class="stat reveal" style="--d:1"><b data-count="stat_speakers">5</b><span>Global<br>Speakers</span></div>
+          <div class="stat reveal" style="--d:2"><b data-count="stat_countries">20+</b><span>Countries<br>Represented</span></div>
+          <div class="stat reveal" style="--d:3"><b data-count="stat_participants">500,000+</b><span>Virtual<br>Participants</span></div>
+          <div class="stat reveal" style="--d:4"><b data-count="stat_exhibitors">20+</b><span>Exhibitors</span></div>
+          <div class="stat reveal" style="--d:5"><b data-count="stat_partners">10+</b><span>Global Strategic<br>Partners</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="kicker">About the conference</p>
+          <h2 class="h2">AI is being built for all of us. <span class="hl">It should be built with all of us.</span></h2>
+          <p class="lead" data-bind="tagline">A free, global, virtual gathering of researchers, builders, policymakers and learners shaping how AI should serve people.</p>
+          <p>The World Conference on Ethical AI brings voices from more than twenty countries into one live room to ask a practical question: how do we build AI that is safe, fair and genuinely useful, especially for communities that are often left out of the conversation? Expect keynotes, candid panels and ideas you can take back to your classroom, startup, ministry or team.</p>
+          <a href="#register" class="btn btn-primary">Join the conversation</a>
+        </div>
+        <div class="pillars">
+          <article class="pillar reveal" style="--d:0"><span class="pillar-ico">◎</span><h3>Responsible innovation</h3><p>Shipping AI products that respect people, with accountability built in from day one.</p></article>
+          <article class="pillar reveal" style="--d:1"><span class="pillar-ico">⛨</span><h3>Safety &amp; governance</h3><p>Policy, regulation and practical guardrails for when systems behave in ways nobody planned.</p></article>
+          <article class="pillar reveal" style="--d:2"><span class="pillar-ico">✺</span><h3>Inclusion &amp; access</h3><p>Moving the Global South from AI consumers to AI creators, with data and models that reflect everyone.</p></article>
+          <article class="pillar reveal" style="--d:3"><span class="pillar-ico">❖</span><h3>Resourceful futures</h3><p>Using AI to stretch scarce resources further in health, education, energy and the planet.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEAKERS -->
+    <section class="section speakers" id="speakers">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker light">Speakers</p>
+          <h2 class="h2 light">Global voices on ethical AI</h2>
+          <p class="sub light" id="speakersSub">Our lineup of global speakers is being revealed. Check back soon, or register to be notified first.</p>
+        </div>
+        <div class="speaker-grid" id="speakerGrid"></div>
+      </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section class="section agenda" id="agenda">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Agenda</p>
+          <h2 class="h2">One evening. One global room.</h2>
+          <p class="sub">All times in <span data-bind="timezone_label">WAT (GMT+1)</span> on Saturday, 19 December 2026.</p>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- AUDIENCE -->
+    <section class="section audience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Who should attend</p>
+          <h2 class="h2">Built for everyone shaping, using or regulating AI</h2>
+        </div>
+        <div class="aud-grid">
+          <div class="aud reveal" style="--d:0"><b>01</b><h3>Builders &amp; founders</h3><p>Engineers, product teams and startups deploying AI in the real world.</p></div>
+          <div class="aud reveal" style="--d:1"><b>02</b><h3>Policy &amp; government</h3><p>Regulators, civil servants and advisers drafting the rules of the road.</p></div>
+          <div class="aud reveal" style="--d:2"><b>03</b><h3>Researchers &amp; academics</h3><p>People studying alignment, bias, safety and the social impact of AI.</p></div>
+          <div class="aud reveal" style="--d:3"><b>04</b><h3>Students &amp; learners</h3><p>Anyone starting a career in tech who wants to build AI the right way.</p></div>
+          <div class="aud reveal" style="--d:4"><b>05</b><h3>Business leaders</h3><p>Executives weighing AI adoption, risk, trust and return on investment.</p></div>
+          <div class="aud reveal" style="--d:5"><b>06</b><h3>Civil society &amp; media</h3><p>NGOs, journalists and advocates holding AI to account.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO JOIN -->
+    <section class="section join" id="join">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker light">How to join</p>
+          <h2 class="h2 light">Three steps to your seat</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal" style="--d:0"><span class="step-n">1</span><h3>Register free</h3><p>Fill the short form below. It takes less than a minute.</p></div>
+          <div class="step reveal" style="--d:1"><span class="step-n">2</span><h3>Get your ticket</h3><p>You'll receive a unique ticket code and a personal ticket page you can return to anytime.</p></div>
+          <div class="step reveal" style="--d:2"><span class="step-n">3</span><h3>Join live</h3><p>On 19 December at 6:00 PM WAT, open your ticket page and join on Zoom or watch on YouTube.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTER -->
+    <section class="section register" id="register">
+      <div class="container reg-grid">
+        <aside class="reg-aside reveal">
+          <p class="kicker">Registration</p>
+          <h2 class="h2">Claim your <span class="hl">free</span> ticket</h2>
+          <p>Seats on Zoom are limited. The YouTube stream is open to all, but registered attendees get the direct Zoom link, reminders and access to resources after the event.</p>
+          <ul class="checks">
+            <li>Live keynotes and panels</li>
+            <li>Direct Zoom access link</li>
+            <li>Event reminders by email</li>
+            <li>Post-event resources</li>
+          </ul>
+          <div class="live-counter">
+            <div><b data-bind="registrations">0</b><span>registered</span></div>
+            <div><b data-bind="registered_countries">0</b><span>countries</span></div>
+          </div>
+          <button class="link-btn" id="findTicketBtn" type="button">Already registered? Find my ticket</button>
+        </aside>
+
+        <div class="reg-card reveal" style="--d:1">
+          <form id="regForm" novalidate>
+            <div class="form-row two">
+              <label class="field"><span>Full name *</span><input name="full_name" autocomplete="name" required placeholder="e.g. Ada Okafor" /><em class="err"></em></label>
+              <label class="field"><span>Email address *</span><input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /><em class="err"></em></label>
+            </div>
+            <div class="form-row two">
+              <label class="field"><span>Phone / WhatsApp</span><input name="phone" type="tel" autocomplete="tel" placeholder="+234 ..." /><em class="err"></em></label>
+              <label class="field"><span>Country *</span><select name="country" id="countrySelect" required><option value="">Select country</option></select><em class="err"></em></label>
+            </div>
+            <div class="form-row two">
+              <label class="field"><span>Organization</span><input name="organization" autocomplete="organization" placeholder="Company, school or institution" /></label>
+              <label class="field"><span>Job title / role</span><input name="job_title" autocomplete="organization-title" placeholder="e.g. Product manager" /></label>
+            </div>
+            <div class="form-row two">
+              <label class="field"><span>I'm attending as</span>
+                <select name="participant_type">
+                  <option value="">Select one</option>
+                  <option>Professional</option><option>Student</option><option>Founder / Entrepreneur</option><option>Researcher / Academic</option><option>Government / Policy</option><option>NGO / Civil society</option><option>Media</option><option>Other</option>
+                </select>
+              </label>
+              <label class="field"><span>How did you hear about us?</span>
+                <select name="heard_from">
+                  <option value="">Select one</option>
+                  <option>Instagram</option><option>X (Twitter)</option><option>LinkedIn</option><option>Facebook</option><option>WhatsApp</option><option>Friend or colleague</option><option>Knowvio AI website</option><option>Email</option><option>Other</option>
+                </select>
+              </label>
+            </div>
+            <fieldset class="field chips-field">
+              <legend>Topics you care about</legend>
+              <div class="chips">
+                <label><input type="checkbox" name="interests" value="AI Safety" /><span>AI Safety</span></label>
+                <label><input type="checkbox" name="interests" value="Policy & Regulation" /><span>Policy &amp; Regulation</span></label>
+                <label><input type="checkbox" name="interests" value="Bias & Fairness" /><span>Bias &amp; Fairness</span></label>
+                <label><input type="checkbox" name="interests" value="Data Privacy" /><span>Data Privacy</span></label>
+                <label><input type="checkbox" name="interests" value="AI in Africa" /><span>AI in Africa</span></label>
+                <label><input type="checkbox" name="interests" value="AI in Education" /><span>AI in Education</span></label>
+                <label><input type="checkbox" name="interests" value="AI in Health" /><span>AI in Health</span></label>
+                <label><input type="checkbox" name="interests" value="Careers in AI" /><span>Careers in AI</span></label>
+              </div>
+            </fieldset>
+            <label class="hp" aria-hidden="true">Website <input name="website_hp" tabindex="-1" autocomplete="off" /></label>
+            <label class="consent"><input type="checkbox" name="consent_updates" checked /> <span>Send me reminders and updates about this event and future Knowvio AI programmes.</span></label>
+            <p class="form-error" id="formError" role="alert"></p>
+            <button class="btn btn-primary btn-lg btn-block" type="submit" id="regSubmit"><span class="btn-label">Register for free</span><span class="spinner" aria-hidden="true"></span></button>
+            <p class="fine">By registering you agree to receive event communications. We never sell your data.</p>
+          </form>
+
+          <div class="success" id="success" hidden>
+            <div class="ticket" id="ticketCard">
+              <div class="ticket-main">
+                <p class="ticket-kicker">ADMIT ONE · VIRTUAL</p>
+                <h3>World Conference<br>on <em>Ethical AI</em></h3>
+                <p class="ticket-name" id="tName"></p>
+                <p class="ticket-meta" id="tCountry"></p>
+                <div class="ticket-when"><span>SAT 19 DEC 2026</span><span>6:00 PM WAT</span></div>
+              </div>
+              <div class="ticket-stub">
+                <small>TICKET</small>
+                <b id="tCode"></b>
+                <small>ATTENDEE</small>
+                <b id="tNum"></b>
+              </div>
+              <div class="ticket-shine" aria-hidden="true"></div>
+            </div>
+            <h3 class="success-title">You're in! 🎉</h3>
+            <p id="successMsg">Your free seat is confirmed. Save your ticket code: you'll use your ticket page to join on the day.</p>
+            <div class="success-actions">
+              <a class="btn btn-primary" id="ticketLink" href="#">Open my ticket page</a>
+              <a class="btn btn-ghost" id="gcalLink" target="_blank" rel="noopener">Add to Google Calendar</a>
+              <button class="btn btn-ghost" id="icsBtn" type="button">Download .ics</button>
+            </div>
+            <div class="share">
+              <span>Invite others:</span>
+              <a id="shareX" target="_blank" rel="noopener">X</a>
+              <a id="shareLi" target="_blank" rel="noopener">LinkedIn</a>
+              <a id="shareWa" target="_blank" rel="noopener">WhatsApp</a>
+              <button type="button" id="copyLink">Copy link</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section class="section partners" id="partners">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Partners &amp; exhibitors</p>
+          <h2 class="h2">Organisations building an ethical AI future</h2>
+        </div>
+        <div class="partner-wrap" id="partnerWrap"></div>
+        <div class="partner-cta reveal">
+          <div>
+            <h3>Partner or exhibit with us</h3>
+            <p>Put your organisation in front of a global audience committed to responsible AI.</p>
+          </div>
+          <a class="btn btn-yellow" id="partnerMail" href="mailto:hello@knowvioai.com?subject=WCEAI%202026%20Partnership">Become a partner</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div class="section-head left reveal">
+          <p class="kicker">FAQ</p>
+          <h2 class="h2">Questions, answered</h2>
+          <p class="sub">Still unsure? Email <a data-bind-href="contact_email" data-bind="contact_email" href="mailto:hello@knowvioai.com">hello@knowvioai.com</a></p>
+        </div>
+        <div class="accordion" id="faqList">
+          <details class="reveal"><summary>Is the conference really free?</summary><p>Yes. There is no ticket fee. Register once and you're in.</p></details>
+          <details class="reveal"><summary>Where does it happen?</summary><p>Online. The conference runs live on Zoom and streams on YouTube, so you can join from anywhere in the world.</p></details>
+          <details class="reveal"><summary>What time does it start in my country?</summary><p>It starts at 6:00 PM West Africa Time (GMT+1) on Saturday, 19 December 2026. <span id="faqLocal"></span></p></details>
+          <details class="reveal"><summary>How do I get the Zoom link?</summary><p>After registering you get a personal ticket page. The Zoom and YouTube links appear there ahead of the event, and registered attendees receive reminders.</p></details>
+          <details class="reveal"><summary>I lost my ticket code. What do I do?</summary><p>Use “Find my ticket” in the registration section and enter the email you registered with.</p></details>
+          <details class="reveal"><summary>Will there be a recording?</summary><p>The YouTube stream remains available after the event, and registered attendees receive follow-up resources.</p></details>
+          <details class="reveal"><summary>Can my organisation partner or exhibit?</summary><p>Absolutely. Use the “Become a partner” button above and our team will reach out.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <canvas id="ctaDots" aria-hidden="true"></canvas>
+      <div class="container">
+        <h2>The future of AI is being decided now.<br><em>Be in the room.</em></h2>
+        <a href="#register" class="btn btn-yellow btn-lg magnetic">Register free <span class="arrow">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="brand light">
+          <svg class="brand-mark" viewBox="0 0 64 32" aria-hidden="true"><path d="M2 20 C14 6, 22 6, 30 16 S 46 28, 62 10" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M18 28 L34 4" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+          <span>KNOWVIO AI</span>
+        </a>
+        <p class="footer-note">The World Conference on Ethical AI is organised by Knowvio AI, a learning platform dedicated to ethical and responsible AI.</p>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul><li><a href="#about">About</a></li><li><a href="#speakers">Speakers</a></li><li><a href="#agenda">Agenda</a></li><li><a href="#register">Register</a></li></ul>
+      </div>
+      <div>
+        <h4>Stay updated</h4>
+        <form class="subscribe" id="subForm"><input type="email" name="email" placeholder="Your email" required aria-label="Email" /><button class="btn btn-yellow" type="submit">Subscribe</button></form>
+        <p class="sub-msg" id="subMsg"></p>
+        <p class="footer-note"><a href="https://www.knowvioai.com" data-bind-href="host_url" target="_blank" rel="noopener">www.knowvioai.com</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Knowvio AI. All rights reserved.</span><a href="/admin">Admin</a></div>
+  </footer>
+
+  <!-- Speaker modal -->
+  <div class="modal" id="speakerModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="smName">
+      <button class="modal-x" data-close aria-label="Close">×</button>
+      <div class="sm-photo" id="smPhoto"></div>
+      <div class="sm-body">
+        <p class="kicker" id="smKicker"></p>
+        <h3 id="smName"></h3>
+        <p class="sm-role" id="smRole"></p>
+        <p class="sm-topic" id="smTopic"></p>
+        <p class="sm-bio" id="smBio"></p>
+        <div class="sm-links" id="smLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Find ticket modal -->
+  <div class="modal" id="findModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card small" role="dialog" aria-modal="true" aria-labelledby="findTitle">
+      <button class="modal-x" data-close aria-label="Close">×</button>
+      <div class="sm-body">
+        <h3 id="findTitle">Find my ticket</h3>
+        <p>Enter the email you registered with.</p>
+        <form id="findForm" class="find-form"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email" /><button class="btn btn-primary" type="submit">Find</button></form>
+        <p class="form-error" id="findError"></p>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/js/countries.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
