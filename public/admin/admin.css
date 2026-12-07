@@ -149,3 +149,7 @@ textarea { min-height: 110px; resize: vertical; }
 .side .logo { display: grid; gap: 6px; font-size: 1.2rem; }
 .side-logo { height: 24px; width: auto; }
 @media (max-width: 900px) { .side .logo span { display: none; } .side-logo { height: 18px; } }
+.side-logo { height: 26px; }
+.login-logo { height: 80px; width: auto; justify-self: center; margin-bottom: 4px; }
+.login-card .logo { text-align: center; font-size: 1.4rem; }
+@media (max-width: 900px) { .side-logo { height: 20px; } }

@@ -467,3 +467,7 @@ main { overflow-x: clip; }
 .nav.menu-open .brand .logo-light { display: block; }
 .footer .brand img { height: 30px; }
 @media (max-width: 600px) { .brand img { height: 22px; } }
+/* new logo sizing */
+.brand img { height: 34px; }
+.footer .brand img.logo-stacked { height: 84px; width: auto; }
+@media (max-width: 600px) { .brand img { height: 28px; } }
